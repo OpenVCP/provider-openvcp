@@ -1,6 +1,6 @@
 # OpenVCP Terraform Provider
 
-Repositório oficial do provider Terraform para o [Openvcp](https://github.com/OpenVCP/opevcp). Módulo Go extraído de terraform/terraform-provider-openvcp.
+Repositório oficial do provider Terraform para o [Openvcp](https://github.com/OpenVCP/openvcp). Módulo Go extraído de terraform/terraform-provider-openvcp.
 
 O projeto original continha apenas o manifesto de dependências. Ainda não há binário, cadastro no Terraform Registry, recursos ou data sources disponíveis. O nome deste repositório é provider-openvcp. Nenhuma publicação de provider foi realizada.
 
