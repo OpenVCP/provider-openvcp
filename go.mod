@@ -1,4 +1,4 @@
-module github.com/rsdenck/openvcp/terraform/terraform-provider-openvcp
+module github.com/OpenVCP/provider-openvcp
 
 go 1.22
 
